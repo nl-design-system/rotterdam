@@ -13,7 +13,7 @@
     "directory": "."
   },
   "engines": {
-    "node": "^24.22.3 || ^26.13.1",
+    "node": "^24.24.0 || ^26.15.0",
     "pnpm": "^12"
   },
   "devDependencies": {
@@ -21,7 +21,7 @@
     "@eslint/js": "9.39.1",
     "@eslint/json": "0.14.0",
     "@nl-design-system/eslint-config": "2.2.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "eslint": "9.39.1",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-perfectionist": "3.9.1",
