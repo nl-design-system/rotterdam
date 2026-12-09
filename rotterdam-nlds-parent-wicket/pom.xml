@@ -207,6 +207,8 @@
                     <version>1.15.1</version>
                     <configuration>
                         <nodeVersion>${node.version}</nodeVersion>
+                        <!-- Node 26+ no longer ships Corepack, so we need to configure it explicitly. -->
+                        <corepackVersion>0.37.0</corepackVersion>
                     </configuration>
                 </plugin>
                 <plugin>
