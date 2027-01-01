@@ -462,8 +462,8 @@ importers:
   packages/storybook:
     devDependencies:
       '@gemeente-denhaag/action':
-        specifier: 0.1.2
-        version: 0.1.2(react@18.3.1)
+        specifier: 4.4.6
+        version: 4.4.6(@babel/runtime@7.28.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@gemeente-denhaag/sidenav':
         specifier: 2.0.0
         version: 2.0.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -2195,23 +2195,29 @@ packages:
     peerDependencies:
       react: ^16.14.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@gemeente-denhaag/action@0.1.2':
-    resolution: {integrity: sha512-UPnsJF2Rcs3YTCwf/WOAcg4H1i9BBCSWBgINZ/eRvz8q8YccP6/3ov2DLwMv/NfggmR/IeTE67CnJgXCnvo18A==}
-
-  '@gemeente-denhaag/button@0.2.3':
-    resolution: {integrity: sha512-2DWmo5zECa7EQddHKkf8u/Wx14MybEqLG06jQWjIJkXVhXrsym+sylzy0AHtmDFsuIU/ypUUBCOyurH3TeZh2w==}
+  '@gemeente-denhaag/action@4.4.6':
+    resolution: {integrity: sha512-99RqEl4lADxo+u7h0ToC1BFs5Y5bPC/VTv/Otgk44Ne2RmxlT4/iWbWwyridvXEwuTt7unUVPVb6qCAiCKH2fQ==}
     peerDependencies:
-      react: ^18.0.0
+      react: 18 || 19
+      react-dom: 18 || 19
 
-  '@gemeente-denhaag/icons@1.0.0':
-    resolution: {integrity: sha512-JiYnISVVn++G6p18TlxV+u4z+vAbA1IInGaCa/8aOrgGsroAwyKcqJ/TvZvoMjRs+sLWkhM9keQRtE4UDlcWOA==}
+  '@gemeente-denhaag/button@4.0.1':
+    resolution: {integrity: sha512-4xHPXDULzo7WUqlAgGXsI7JN3v7/4sSCKjLu9oRFr3m1pcAeWDdS6FzOfq41xZ/x59QfSOG7UtLSfypuKNHWhQ==}
     peerDependencies:
-      react: ^18.0.0
+      react: 18 || 19
+      react-dom: 18 || 19
 
-  '@gemeente-denhaag/link@0.2.3':
-    resolution: {integrity: sha512-j69w1yZEJG6ipMJlcyAZecG3Iz0Vqgu2WZAEgyxPko4r4MYZGOQDCRNV1CAtkM24uYuRPqnIgBtz6Jh6RTFs7g==}
+  '@gemeente-denhaag/icons@4.3.0':
+    resolution: {integrity: sha512-ysB69oXGCEU7W/ZIM1e9KckZ2YiRqvyCMd/2gri1RNNYYMIgJPg10HJ3Ii3WARbR7Lh6OO41iIH4RINE22elpw==}
     peerDependencies:
-      react: ^18.0.0
+      react: 18 || 19
+      react-dom: 18 || 19
+
+  '@gemeente-denhaag/link@4.2.4':
+    resolution: {integrity: sha512-LbjS76aIMaEMRdCLhAqfWAdgSZwDCn7Wxd1s6cocE2FM+2LhFQnoMi+ftfS1egZFBxDmJO/GF1q4tZa4zrPKOg==}
+    peerDependencies:
+      react: 18 || 19
+      react-dom: 18 || 19
 
   '@gemeente-denhaag/sidenav@2.0.0':
     resolution: {integrity: sha512-en7J1FxYG5xuu/2nvANraFS3nbRxKNi6+vxRPqSi9lPYH1ChG2EBCjbVOe7riarEcb++tglQkIjx6HRcivgctw==}
@@ -2220,10 +2226,11 @@ packages:
       react: 18 || 19
       react-dom: 18 || 19
 
-  '@gemeente-denhaag/utils@0.2.3-alpha.421':
-    resolution: {integrity: sha512-QLVzeZSHOxyVKZJS7E54nQmv5Ub4MxBZBDEGeHc53SO1CtTPie2kdu97kKdmy+QgtqvY1s9VK0NQSTVAJKZiew==}
+  '@gemeente-denhaag/utils@3.1.2':
+    resolution: {integrity: sha512-XAu1PHqZ6fdnnZ1w6QHbCyJGfXniyJiMCqpZGQEGOzJgekFKMAoVmMGFQgFa6MOKyFpY9l8uwpN+bensCDEkdA==}
     peerDependencies:
-      react: ^18.0.0
+      react: 18 || 19
+      react-dom: 18 || 19
 
   '@humanfs/core@0.19.1':
     resolution: {integrity: sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA==}
@@ -2480,6 +2487,12 @@ packages:
       '@emnapi/core': ^1.7.1 || ^2.0.0-alpha.4
       '@emnapi/runtime': ^1.7.1 || ^2.0.0-alpha.4
 
+  '@nl-design-system-candidate/button-react@1.1.0':
+    resolution: {integrity: sha512-Zi2QGpAq6/AWkL0hf9BNcNp8AQUV5yyDcKw7WDBuZ3W0ci/EF46ZfvntTbbBpHX09lYqS6F4Vf7hPGh1BdGxTg==}
+    peerDependencies:
+      '@babel/runtime': ^7
+      react: ^18 || ^19
+
   '@nl-design-system-candidate/code-block-css@1.1.4':
     resolution: {integrity: sha512-NWgPLB5pVQURW0WA3+bNdvwZVCHyVqPB5fK5THUa2oBTtp4c5etG3e7C6xOSYCKYHOYE16GJ1jBRROA+LsPTUQ==}
 
@@ -2494,6 +2507,15 @@ packages:
 
   '@nl-design-system-candidate/link-css@2.0.2':
     resolution: {integrity: sha512-s0r4PnL9LmmGpCX3D0O+j63dzumnm00nNMru6ZPj/7uhQKRw5WBh1ShwlYlYBuNRFAF72eqrcq0K6R3CbQRO7Q==}
+
+  '@nl-design-system-candidate/link-css@3.0.0':
+    resolution: {integrity: sha512-M5J3edajdsGfcFOYuqx7tHoC0seCHqnFwh3ak6P8MAo20/OLA1Eod7lTQmoIvXzswyD6TiZp0qjLvGpwfHLqmg==}
+
+  '@nl-design-system-candidate/link-react@1.1.9':
+    resolution: {integrity: sha512-Yo582ngNWExFMdZm5Na+wr+drmgQ6Th+fFKv/YiRSJCwNokzmylYOLY28X93g6l8Oq0KrrHvIowSC09ExvBmZw==}
+    peerDependencies:
+      '@babel/runtime': ^7
+      react: ^18 || ^19
 
   '@nl-design-system-candidate/number-badge-css@1.1.4':
     resolution: {integrity: sha512-3WR112H7dTT5fC0dgkxLMnB0nibNWjVpiUG+9DWw6yCcFOdK9k58xhgDLUCjG5kAPiBCKRz9ijrfWlf/kKk5rw==}
@@ -4952,11 +4974,11 @@ packages:
     resolution: {integrity: sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==}
     engines: {node: '>=0.11'}
 
-  date-fns@3.6.0:
-    resolution: {integrity: sha512-fRHTG8g/Gif+kSh50gaGEdToemgfj74aRX3swtiouboip5JDLAyDE9F11nHMIcvOaXeOC6D7SpNhi7uFyB7Uww==}
-
   date-fns@4.1.0:
     resolution: {integrity: sha512-Ukq0owbQXxa/U3EGtsdVBkR1w7KOQ5gIBqdH2hkvknzZPYvBxb/aa6E8L7tmjFtkwZBu3UXBbjIgPo/Ez4xaNg==}
+
+  date-fns@4.4.0:
+    resolution: {integrity: sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==}
 
   debug@3.2.7:
     resolution: {integrity: sha512-CFjzYYAi4ThfiQvizrFQevTTXHtnCqWfe7x1AhgEscTz6ZbLbfoLRLPugTQyBth6f8ZERVUSyWHFD/7Wu4t1XQ==}
@@ -10582,29 +10604,41 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@gemeente-denhaag/action@0.1.2(react@18.3.1)':
+  '@gemeente-denhaag/action@4.4.6(@babel/runtime@7.28.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@gemeente-denhaag/button': 0.2.3(react@18.3.1)
-      '@gemeente-denhaag/icons': 1.0.0(react@18.3.1)
-      '@gemeente-denhaag/link': 0.2.3(react@18.3.1)
-      '@gemeente-denhaag/utils': 0.2.3-alpha.421(react@18.3.1)
-      date-fns: 3.6.0
+      '@gemeente-denhaag/button': 4.0.1(@babel/runtime@7.28.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gemeente-denhaag/link': 4.2.4(@babel/runtime@7.28.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@gemeente-denhaag/utils': 3.1.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      clsx: 2.1.1
+      date-fns: 4.4.0
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
-      - react
+      - '@babel/runtime'
 
-  '@gemeente-denhaag/button@0.2.3(react@18.3.1)':
+  '@gemeente-denhaag/button@4.0.1(@babel/runtime@7.28.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@gemeente-denhaag/icons': 1.0.0(react@18.3.1)
+      '@nl-design-system-candidate/button-react': 1.1.0(@babel/runtime@7.28.4)(react@18.3.1)
       react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
 
-  '@gemeente-denhaag/icons@1.0.0(react@18.3.1)':
+  '@gemeente-denhaag/icons@4.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
+      clsx: 2.1.1
       react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
 
-  '@gemeente-denhaag/link@0.2.3(react@18.3.1)':
+  '@gemeente-denhaag/link@4.2.4(@babel/runtime@7.28.4)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@gemeente-denhaag/icons': 1.0.0(react@18.3.1)
+      '@gemeente-denhaag/icons': 4.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@nl-design-system-candidate/link-react': 1.1.9(@babel/runtime@7.28.4)(react@18.3.1)
       react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+    transitivePeerDependencies:
+      - '@babel/runtime'
 
   '@gemeente-denhaag/sidenav@2.0.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
@@ -10612,10 +10646,11 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@gemeente-denhaag/utils@0.2.3-alpha.421(react@18.3.1)':
+  '@gemeente-denhaag/utils@3.1.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      date-fns: 3.6.0
+      date-fns: 4.4.0
       react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
 
   '@humanfs/core@0.19.1': {}
 
@@ -10997,6 +11032,12 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
+  '@nl-design-system-candidate/button-react@1.1.0(@babel/runtime@7.28.4)(react@18.3.1)':
+    dependencies:
+      '@babel/runtime': 7.28.4
+      clsx: 2.1.1
+      react: 18.3.1
+
   '@nl-design-system-candidate/code-block-css@1.1.4': {}
 
   '@nl-design-system-candidate/code-css@2.0.4': {}
@@ -11006,6 +11047,15 @@ snapshots:
   '@nl-design-system-candidate/heading-css@1.1.2': {}
 
   '@nl-design-system-candidate/link-css@2.0.2': {}
+
+  '@nl-design-system-candidate/link-css@3.0.0': {}
+
+  '@nl-design-system-candidate/link-react@1.1.9(@babel/runtime@7.28.4)(react@18.3.1)':
+    dependencies:
+      '@babel/runtime': 7.28.4
+      '@nl-design-system-candidate/link-css': 3.0.0
+      clsx: 2.1.1
+      react: 18.3.1
 
   '@nl-design-system-candidate/number-badge-css@1.1.4': {}
 
@@ -13529,9 +13579,9 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.28.4
 
-  date-fns@3.6.0: {}
-
   date-fns@4.1.0: {}
+
+  date-fns@4.4.0: {}
 
   debug@3.2.7(supports-color@8.1.1):
     dependencies:
